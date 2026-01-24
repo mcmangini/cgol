@@ -20,7 +20,7 @@ sudo make uninstall
 cgol [OPTION]
 ```
 
-### Options
+## Options
 
 - `-h, --help`
     - Display usage message
@@ -31,11 +31,9 @@ cgol [OPTION]
 
 #### Patterns
 
-Patterns are predefined grids represented by .txt files. The first line of the file specifies the dimensions of the grid in the format:
+Patterns are predefined grids represented by .txt files. The first line of the file specifies the dimensions of the grid in the format `<rows>x<columns>`.
 
-`<rows>x<columns>`
-
-The following lines represent the cells of the grid, with a '0' representing a DEAD cell and a '1' representing an ALIVE cell.
+The following lines represent the cells of the grid, with a `0` representing a DEAD cell and a `1` representing an ALIVE cell.
 
 Refer to the included pattern files for examples of proper formatting.
 
