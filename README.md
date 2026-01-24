@@ -2,6 +2,10 @@
 
 Conway's Game of Life, in your terminal, written in C with ncurses.
 
+<p align="center">
+    <img width="400" alt="Screenshot of the Gosper glider gun running in cgol" src="https://github.com/user-attachments/assets/9c3f6e98-bcdc-45d9-a09b-156560216ec4" />
+</p>
+
 ## Installation
 
 ```
