@@ -20,7 +20,7 @@ sudo make uninstall
 cgol [OPTION]
 ```
 
-## Options
+### Options
 
 - `-h, --help`
     - Display usage message
@@ -29,7 +29,7 @@ cgol [OPTION]
 - `-w, --wrap`
     - Wrap the grid at the edges
 
-#### Patterns
+### Patterns
 
 Patterns are predefined grids represented by .txt files. The first line of the file specifies the dimensions of the grid in the format `<rows>x<columns>`.
 
