@@ -4,7 +4,7 @@
  * This program implements Conway's Game of Life in the terminal
  * using ncurses.
  *
- * Author (2025):
+ * Author (2026):
  *      Mark C. Mangini (mark.c.mangini@gmail.com)
  *                      (github.com/mcmangini)
  */
